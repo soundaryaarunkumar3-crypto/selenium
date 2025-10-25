@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Leaftaps">
+  <test thread-count="2" name="Lead" parallel="classes">
+	   <classes>
+      <class name="week4.Createlead"/>
+      <class name="week4.Dropdown"/>
+    </classes>
+  </test> <!-- Lead -->
+</suite> <!-- Leaftaps -->
